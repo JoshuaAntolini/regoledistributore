@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Mercato</title>
+</head>
+<body>
+    <h1>Mercato</h1>
+    <p>Inserire l'età:</p>
+    <input id="eta" type="number"><br>
+    
+    <p>Inserire il credito:</p>
+    <input id="soldi" type="number">
+
+    <button onclick="regoleDistributore()">Compra</button>
+
+    <p id="risultato"></p>
+
+<script>
+function regoleDistributore() {
+    
+    let eta = Number(document.getElementById("eta").value);
+    let soldi = Number(document.getElementById("soldi").value);
+    let risultato = document.getElementById("risultato");
+
+    if (eta < 14) {
+        if (soldi >= 2) {
+            risultato.innerHTML = "Puoi comprare il succo";
+        } else {
+            risultato.innerHTML = "Soldi insufficienti";
+        }
+    } else {
+        if (soldi >= 5) {
+            risultato.innerHTML = "Puoi comprare una bibita alcolica";
+        } else if (soldi = 1) {
+            risultato.innerHTML = "Puoi comprare un'acqua";
+        } else {
+            risultato.innerHTML = "Soldi insufficienti";
+        }
+    }
+}
+</script>
+</body>
+</html>
